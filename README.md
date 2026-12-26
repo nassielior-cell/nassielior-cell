@@ -3,29 +3,33 @@
 **Electronics Project Manager | Systems Engineering & Integration**<br>
 **AI Agents & Workflow Automation | Electrical & Electronics Engineering Student**
 
-Since October 2026, I’ve managed electronics projects and worked on system integration, electrical and electronic system design, component selection and technical documentation.
+I manage electronics projects, from component selection and electrical design to integration and technical documentation. I trained as a practical engineer in electronics and am studying Electrical and Electronics Engineering at Holon Institute of Technology (HIT).
 
-I trained as a practical engineer in electronics and am pursuing a bachelor’s degree in Electrical and Electronics Engineering at Holon Institute of Technology (HIT).
+In my personal projects I use the same approach to integration. I define what each component must deliver, check the handoffs and trace failures back to the assumptions behind them.
 
-## [Engineering Portfolio](https://elior-nassi-engineering.pages.dev/)
+### KIRA · AI Agent Orchestration & Desktop Automation
 
-Try four interactive demos in your browser. No installation or sign-in required.
+**Experimental desktop platform.** I’m building a bilingual workspace on top of Hermes Agent by Nous Research. Try a sample task, inspect the handoff between agents and see how two reviewers can agree on a wrong answer.
 
-![Thermal simulation, experiment timeline, engineering calculator and bilingual reading controls](portfolio.png)
+[Explore Project](https://nassielior-cell.github.io/KIRA-Agent-Lab/) · [Interactive Demo](https://nassielior-cell.github.io/KIRA-Agent-Lab/demo/) · [Watch Demo](https://nassielior-cell.github.io/KIRA-Agent-Lab/#watch) · [Source Code](https://github.com/nassielior-cell/KIRA-Agent-Lab)
 
-### Selected Projects & Live Demos
+### DEUS · Local AI Agent Platform
 
-- **[Hardware Telemetry & Thermal Control Lab](https://elior-nassi-engineering.pages.dev/thermal-lab/)** — How early should a system react to rising temperatures? Change the response delay in a simulation, compare the forecast with a later sample or simulate a sensor failure.
-- **[Experiment Lifecycle Tracker](https://elior-nassi-engineering.pages.dev/experiment-tracker/)** — A completed run can still be wrong. Interrupt an experiment, reload the page and inject an error to see how verification catches it.
-- **[Verified Engineering Calculator](https://elior-nassi-engineering.pages.dev/calculator/)** — Trace unit conversions and substitutions in English or Hebrew. Try Ohm’s law with volts, kilohms and milliamps.
-- **[Accessible Web Widget](https://elior-nassi-engineering.pages.dev/reading-widget/)** — Adjust text size, spacing and contrast, then compare the original and adjusted article in either language. This beta has no accessibility certification.
+**Research and reconstruction.** I’m exploring how an assistant can share a PC with other work. Follow a task through the interface, then use the Python lab to see when the scheduler defers it and how it keeps the original goal in context.
 
-The thermal lab and the experiment tracker are standalone demos drawn from different parts of one ongoing personal project.
+[Explore Project](https://nassielior-cell.github.io/DEUS-Agent-Lab/) · [Interactive Demo](https://nassielior-cell.github.io/DEUS-Agent-Lab/demo/) · [Watch Demo](https://nassielior-cell.github.io/DEUS-Agent-Lab/#watch) · [Source Code](https://github.com/nassielior-cell/DEUS-Agent-Lab)
 
-## AI-Assisted Development & Engineering Workflow
+Both browser demos use scripted examples. The repositories contain selected implementations, tests and reproducible open questions. The full desktop systems remain private.
 
-For personal projects, I define requirements, research alternatives and decide how the components should work together. I use ChatGPT for technical research and analysis, coordinate AI agents across tasks and connect tools to automate repeated steps.
+### How I work with AI
 
-Codex generated and revised code, wrote tests and ran checks for these demos. I set the acceptance criteria, identify problems, guide troubleshooting and evaluate the results to decide what to change next.
+I set the requirements, compare designs and decide what passes. I use ChatGPT for research and coordinate coding agents to implement components, write tests and investigate failures. I review their results against the original task and keep examples that expose gaps.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/elior-nassi)
+### Independent tools and engineering labs
+
+- [Nagish](https://nagish-public.pages.dev/en/) · Free Hebrew and English reading and display preferences for websites. [עברית](https://nagish-public.pages.dev/he/) · [Installation](https://nagish-public.pages.dev/en/#generator) · [Source](https://github.com/nassielior-cell/Nagish)
+- [Engineering portfolio](https://elior-nassi-engineering.pages.dev/) · [Thermal control](https://elior-nassi-engineering.pages.dev/thermal-lab/) · [Experiment tracking](https://elior-nassi-engineering.pages.dev/experiment-tracker/) · [Engineering calculator](https://elior-nassi-engineering.pages.dev/calculator/)
+
+[Connect on LinkedIn](https://www.linkedin.com/in/elior-nassi)
+
+© 2026 Elior Nassi
